@@ -1,0 +1,512 @@
+[
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-26",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "1",
+                    "PcId": "1",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "PaqCar31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-26",
+                    "VaIt": "6",
+                    "ItCd": "FK13-01",
+                    "Qu": "15",
+                    "PcId": "1",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "PaqCar31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-27",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "9.5",
+                    "PcId": "1",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-27",
+                    "VaIt": "6",
+                    "ItCd": "FK13-02",
+                    "Qu": "10.5",
+                    "PcId": "1",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "5",
+                    "PcId": "1",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "6.5",
+                    "PcId": "2",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "6.5",
+                    "PcId": "2",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-31",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "4.5",
+                    "PcId": "2",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "6.5",
+                    "PcId": "3",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "6.5",
+                    "PcId": "3",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-31",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "4.5",
+                    "PcId": "3",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tris4142"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "10",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F017-02",
+                    "Qu": "0.5",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "6",
+                    "ItCd": "FK12-01",
+                    "Qu": "100",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "6",
+                    "ItCd": "FK13-02",
+                    "Qu": "10.5",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "8.5",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "6",
+                    "ItCd": "FK12-01",
+                    "Qu": "100",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "6",
+                    "ItCd": "FK13-01",
+                    "Qu": "15",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-31",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "9.5",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Toneel11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-31",
+                    "VaIt": "6",
+                    "ItCd": "FK12-01",
+                    "Qu": "100",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Toneel11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-31",
+                    "VaIt": "6",
+                    "ItCd": "FK13-02",
+                    "Qu": "10.5",
+                    "PcId": "4",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Toneel11"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "3.5",
+                    "PcId": "5",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tristan"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "1",
+                    "ItCd": "F017-02",
+                    "Qu": "0.5",
+                    "PcId": "5",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tristan"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-28",
+                    "VaIt": "6",
+                    "ItCd": "FK13-01",
+                    "Qu": "15",
+                    "PcId": "5",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Tristan"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-29",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "9.5",
+                    "PcId": "6",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-29",
+                    "VaIt": "1",
+                    "ItCd": "F017-02",
+                    "Qu": "0.5",
+                    "PcId": "6",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-29",
+                    "VaIt": "6",
+                    "ItCd": "FK13-02",
+                    "Qu": "10.5",
+                    "PcId": "6",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Semele31"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "1",
+                    "ItCd": "F001-01",
+                    "Qu": "8.5",
+                    "PcId": "7",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "6",
+                    "ItCd": "FK12-01",
+                    "Qu": "100",
+                    "PcId": "7",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    },
+    {
+        "PtRealization": {
+            "Element": {
+                "Fields": {
+                    "CreateDeclarations": true,
+                    "DaTi": "2026-01-30",
+                    "VaIt": "6",
+                    "ItCd": "FK13-01",
+                    "Qu": "15",
+                    "PcId": "7",
+                    "Pay": true,
+                    "Purc": false,
+                    "RfCs": "Trist1112"
+                }
+            }
+        }
+    }
+]
